@@ -1,0 +1,20 @@
+# Core libraries
+opencv-python==4.10.0.84
+numpy==1.26.4
+Pillow==10.3.0
+
+# YOLOv8 (Ultralytics)
+ultralytics==8.3.15
+
+# Tracking
+deep-sort-realtime==1.3.1
+
+# Face Recognition
+insightface==0.7.3
+onnxruntime==1.17.0
+
+# Database
+sqlite-utils==3.36
+
+# Utility
+tqdm==4.66.3

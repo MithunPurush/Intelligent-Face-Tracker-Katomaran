@@ -1,0 +1,11 @@
+{
+    "video_path": "sample_video.mp4",
+    "detection_model": "yolov8n.pt",
+    "face_detection_confidence": 0.45,
+    "face_recognition_threshold": 0.6,
+    "max_track_age": 30,
+    "min_track_hits": 3,
+    "skip_frames": 20,
+    "db_path": "visitors.db",
+    "log_dir": "logs/"
+}
